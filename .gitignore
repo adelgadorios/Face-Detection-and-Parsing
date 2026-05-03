@@ -1,0 +1,7 @@
+train/
+.venv/
+__pycache__/
+*.pth
+*.pt
+*.pyc
+.env
